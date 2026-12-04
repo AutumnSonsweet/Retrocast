@@ -1,0 +1,80 @@
+[
+  {
+    "year": 2026,
+    "paper": "全国Ⅰ卷",
+    "examDate": "2026-06-07",
+    "topic": "词语理解的变化与成长",
+    "quote": "在你的成长过程中，你对哪一个词语的理解发生了变化？",
+    "source": {
+      "name": "新华网",
+      "url": "https://www.xinhuanet.com/edu/20260607/bb187509af0e46139a7d5e7dd1ce4fab/c.html"
+    }
+  },
+  {
+    "year": 2025,
+    "paper": "全国一卷",
+    "examDate": "2025-06-07",
+    "topic": "抗战文学与民族精神",
+    "quote": "他想要给孩子们唱上一段，可是心里直翻腾，开不了口。",
+    "note": "材料共三则，另两则选自艾青《我爱这土地》和穆旦《赞美》，此处只引老舍《鼓书艺人》一句。",
+    "source": {
+      "name": "新华网",
+      "url": "https://www.xinhuanet.com/edu/20250607/a3ccbb7424eb472bb05a5429f5128880/c.html"
+    }
+  },
+  {
+    "year": 2024,
+    "paper": "新课标I卷",
+    "examDate": "2024-06-07",
+    "topic": "答案与问题",
+    "quote": "随着互联网的普及、人工智能的应用，越来越多的问题能很快得到答案。那么，我们的问题是否会越来越少？",
+    "source": {
+      "name": "新华网",
+      "url": "https://www.news.cn/edu/20240607/4894d4cd7f9f447e9ca1cca26e92fed8/c.html"
+    }
+  },
+  {
+    "year": 2023,
+    "paper": "新课标I卷",
+    "examDate": "2023-06-07",
+    "topic": "故事的力量",
+    "quote": "好的故事，可以改变一个人的命运，可以展现一个民族的形象……故事是有力量的。",
+    "source": {
+      "name": "新华网",
+      "url": "http://education.news.cn/20230607/a4eeaa26280f479084a0a5a0c1dfc184/c.html"
+    }
+  },
+  {
+    "year": 2022,
+    "paper": "全国新高考Ⅰ卷",
+    "examDate": "2022-06-07",
+    "topic": "本手、妙手、俗手",
+    "quote": "本手是基础，妙手是创造。一般来说，对本手理解深刻，才可能出现妙手；否则，难免下出俗手，水平也不易提升。",
+    "source": {
+      "name": "人民网",
+      "url": "http://edu.people.com.cn/n1/2022/0607/c1006-32440256.html"
+    }
+  },
+  {
+    "year": 2021,
+    "paper": "全国新高考Ⅰ卷",
+    "examDate": "2021-06-07",
+    "topic": "体育之效与强弱之变",
+    "quote": "生而强者如果滥用其强，即使是至强者，最终也许会转为至弱；而弱者如果勤自锻炼，增益其所不能，久之也会变而为强。",
+    "source": {
+      "name": "新华网",
+      "url": "http://education.news.cn/2021-06/07/c_1211190259.htm"
+    }
+  },
+  {
+    "year": 2020,
+    "paper": "全国新高考Ⅰ卷",
+    "examDate": "2020-07-07",
+    "topic": "疫情中的距离与联系",
+    "quote": "请综合以上材料，以“疫情中的距离与联系”为主题，写一篇文章。",
+    "source": {
+      "name": "人民网",
+      "url": "http://edu.people.com.cn/n1/2020/0707/c367001-31774310.html"
+    }
+  }
+]

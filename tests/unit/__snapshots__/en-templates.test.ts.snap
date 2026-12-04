@@ -1,0 +1,501 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`cityWeather templates (English) > matches the snapshot 1`] = `
+[
+  {
+    "body": "Following a thorough review of the atmosphere, Retrocast forecasts the following for London on Thursday, December 3: light rain, a low of 4.1°C (39°F), a high of 9.8°C (50°F), southwest winds up to 31 km/h, and 2.4 mm of precipitation.",
+    "closing": "We have checked. We were right.",
+  },
+  {
+    "body": "Our forecasters met late into the night and reached a unanimous verdict. London, Thursday, December 3: light rain, temperatures between 4.1°C (39°F) and 9.8°C (50°F), southwest winds up to 31 km/h, and 2.4 mm of precipitation.",
+    "closing": "The forecast came true in full, as forecasts made afterwards tend to.",
+  },
+  {
+    "body": "Here is a weather forecast that is late but accurate. London, Thursday, December 3: light rain, 4.1°C (39°F) to 9.8°C (50°F), southwest winds up to 31 km/h, and 2.4 mm of precipitation.",
+    "closing": "Better late than wrong.",
+  },
+  {
+    "body": "Using its proprietary Already Happened model, Retrocast can reveal the weather in London on Thursday, December 3: light rain, a high of 9.8°C (50°F), a low of 4.1°C (39°F), southwest winds up to 31 km/h, and 2.4 mm of precipitation.",
+    "closing": "The model remains unbeaten.",
+  },
+  {
+    "body": "A public service announcement for London. On Thursday, December 3 the city saw light rain, a low of 4.1°C (39°F), a high of 9.8°C (50°F), southwest winds up to 31 km/h, and 2.4 mm of precipitation. It is now too late to bring a coat.",
+    "closing": "The forecast, however, was spot on.",
+  },
+  {
+    "body": "Retrocast’s position on the weather in London on Thursday, December 3 has never wavered: light rain, 4.1°C (39°F) to 9.8°C (50°F), southwest winds up to 31 km/h, and 2.4 mm of precipitation.",
+    "closing": "History has backed us up.",
+  },
+  {
+    "body": "Our chief forecaster looked back at the sky over London on Thursday, December 3 and is prepared to state, on the record: light rain, temperatures between 4.1°C (39°F) and 9.8°C (50°F), southwest winds up to 31 km/h, and 2.4 mm of precipitation.",
+    "closing": "The chief forecaster says it was not hard.",
+  },
+  {
+    "body": "Lead time: minus one day. Location: London. Forecast for Thursday, December 3: light rain, a low of 4.1°C (39°F), a high of 9.8°C (50°F), southwest winds up to 31 km/h, and 2.4 mm of precipitation.",
+    "closing": "Accuracy: 100%.",
+  },
+  {
+    "body": "No satellite images, no computer models, no guesswork. On Thursday, December 3, London had light rain, 4.1°C (39°F) to 9.8°C (50°F), southwest winds up to 31 km/h, and 2.4 mm of precipitation.",
+    "closing": "Retrocast stands by every word of this forecast.",
+  },
+  {
+    "body": "The following forecast has been fact-checked. London, Thursday, December 3: light rain, a low of 4.1°C (39°F), a high of 9.8°C (50°F), southwest winds up to 31 km/h, and 2.4 mm of precipitation.",
+    "closing": "Fact-checker: time.",
+  },
+]
+`;
+
+exports[`football templates (English) > matches the snapshot 1`] = `
+[
+  {
+    "body": "Retrocast’s sports desk forecasts that on Wednesday, December 2 there were 10 matches in the Premier League and La Liga. In the Premier League, Chelsea 2–1 Crystal Palace. The full results are below.",
+    "closing": "Every score matched our forecast, goal for goal.",
+  },
+  {
+    "body": "Our commentator has now watched the games and is ready to make his predictions. Wednesday, December 2: 10 matches in the Premier League and La Liga, including Chelsea 2–1 Crystal Palace in the Premier League.",
+    "closing": "He got all of them right.",
+  },
+  {
+    "body": "Moments after the final whistle, Retrocast issued its forecast: on Wednesday, December 2, in the Premier League, Chelsea 2–1 Crystal Palace. The rest of the day’s results from the Premier League and La Liga follow.",
+    "closing": "Every goal was in line with our expectations.",
+  },
+  {
+    "body": "Ladies and gentlemen, Retrocast forecast every one of the 10 matches on Wednesday, December 2, shortly after they were played. The pick of them, in the Premier League: Chelsea 2–1 Crystal Palace.",
+    "closing": "Our forecasts are never affected by form on the day.",
+  },
+  {
+    "body": "Our football analyst stated firmly after the game that on Wednesday, December 2, in the Premier League, Chelsea 2–1 Crystal Palace. He also called the other 9 matches in the Premier League and La Liga, correctly.",
+    "closing": "He says it is easy if you wait until the end.",
+  },
+  {
+    "body": "Results forecast for the Premier League and La Liga. On Wednesday, December 2 there were 10 matches, headed by Chelsea 2–1 Crystal Palace in the Premier League. Full results in the table.",
+    "closing": "No upsets. Not for us, anyway.",
+  },
+  {
+    "body": "Some people try to predict the score before the game. We do it after. On Wednesday, December 2, in the Premier League, Chelsea 2–1 Crystal Palace. There were 10 matches in the Premier League and La Liga, all listed below.",
+    "closing": "Our post-match predictions are 100% accurate.",
+  },
+  {
+    "body": "Our data team has studied the match footage in depth and forecasts that on Wednesday, December 2, in the Premier League, Chelsea 2–1 Crystal Palace. Of 10 matches that day, not one went against our forecast.",
+    "closing": "By “in depth” we mean all the way to the end.",
+  },
+  {
+    "body": "And now the football forecast. On Wednesday, December 2, the Premier League and La Liga produced 10 matches between them. In the Premier League, Chelsea 2–1 Crystal Palace.",
+    "closing": "The results were identical to our forecast.",
+  },
+  {
+    "body": "On Wednesday, December 2, in the Premier League, Chelsea 2–1 Crystal Palace. Retrocast knew the result the moment the final whistle went. There were 10 matches in the Premier League and La Liga that day.",
+    "closing": "We have excellent sources.",
+  },
+]
+`;
+
+exports[`fx templates (English) > matches the snapshot 1`] = `
+[
+  {
+    "body": "After a rigorous analysis of the reference rates, Retrocast forecasts the following for Thursday, December 3: the euro was set at 1.0827 US dollars, down 0.27% from the day before.",
+    "closing": "The European Central Bank later published exactly the same figure.",
+  },
+  {
+    "body": "Our currency desk waited for 16:00 Frankfurt time, then made its call for Thursday, December 3: the euro was set at 1.0827 US dollars, down 0.27% from the day before.",
+    "closing": "Waiting a little longer is how we stay accurate.",
+  },
+  {
+    "body": "This is Retrocast’s exchange rate forecast. On Thursday, December 3, the euro was set at 1.0827 US dollars, down 0.27% from the day before.",
+    "closing": "There is no margin of error, only a time lag.",
+  },
+  {
+    "body": "Our currency model has a single input, which is the reference rate itself. Its output for Thursday, December 3: the euro was set at 1.0827 US dollars, down 0.27% from the day before.",
+    "closing": "Input and output agree perfectly. The model is very stable.",
+  },
+  {
+    "body": "Retrocast never comments on currencies until they have finished moving. On Thursday, December 3, the euro was set at 1.0827 US dollars, down 0.27% from the day before.",
+    "closing": "That is why we have never been wrong about one.",
+  },
+  {
+    "body": "No talk of interest rates, trade figures or central bank speeches. Just the result. On Thursday, December 3, the euro was set at 1.0827 US dollars, down 0.27% from the day before.",
+    "closing": "The result matched our forecast to the last decimal place.",
+  },
+  {
+    "body": "Our currency correspondent watched the rates all day and can now confirm: on Thursday, December 3, the euro was set at 1.0827 US dollars, down 0.27% from the day before.",
+    "closing": "She says she knew it at 16:00.",
+  },
+  {
+    "body": "According to Retrocast, on Thursday, December 3, the euro was set at 1.0827 US dollars, down 0.27% from the day before. The ECB has since confirmed this.",
+    "closing": "We thank the bank for its cooperation.",
+  },
+  {
+    "body": "A viewer asked whether the euro was going up or down. Our answer was clear: on Thursday, December 3, the euro was set at 1.0827 US dollars, down 0.27% from the day before.",
+    "closing": "The question was about tomorrow. The answer was about yesterday. It was correct.",
+  },
+  {
+    "body": "Once the reference rates were out, Retrocast could finally reveal its forecast for Thursday, December 3: the euro was set at 1.0827 US dollars, down 0.27% from the day before.",
+    "closing": "It was right. It was always going to be right.",
+  },
+]
+`;
+
+exports[`lottery templates (English) > matches the snapshot 1`] = `
+[
+  {
+    "body": "After careful study of the most recent draws, Retrocast forecasts the following: the Powerball draw on Wednesday, December 2 came up 1, 28, 34, 39, and 44, with a Powerball of 16; the Mega Millions draw on Tuesday, December 1 came up 11, 26, 29, 31, and 52, with a Mega Ball of 10.",
+    "closing": "Every number was correct.",
+  },
+  {
+    "body": "Retrocast’s lottery desk has completed its forecast of the latest draws: the Powerball draw on Wednesday, December 2 came up 1, 28, 34, 39, and 44, with a Powerball of 16; the Mega Millions draw on Tuesday, December 1 came up 11, 26, 29, 31, and 52, with a Mega Ball of 10.",
+    "closing": "We got every ball, once it had been drawn.",
+  },
+  {
+    "body": "Retrocast is pleased to announce the winning numbers, now that they have been announced: the Powerball draw on Wednesday, December 2 came up 1, 28, 34, 39, and 44, with a Powerball of 16; the Mega Millions draw on Tuesday, December 1 came up 11, 26, 29, 31, and 52, with a Mega Ball of 10.",
+    "closing": "Timing is everything.",
+  },
+  {
+    "body": "The lottery forecast, issued after the draw as usual: the Powerball draw on Wednesday, December 2 came up 1, 28, 34, 39, and 44, with a Powerball of 16; the Mega Millions draw on Tuesday, December 1 came up 11, 26, 29, 31, and 52, with a Mega Ball of 10.",
+    "closing": "Forecast accuracy: 100%. Forecast usefulness: limited.",
+  },
+  {
+    "body": "Our numbers expert looked at the latest draws and called every ball: the Powerball draw on Wednesday, December 2 came up 1, 28, 34, 39, and 44, with a Powerball of 16; the Mega Millions draw on Tuesday, December 1 came up 11, 26, 29, 31, and 52, with a Mega Ball of 10.",
+    "closing": "The expert says the results page was a great help.",
+  },
+  {
+    "body": "We do not pick numbers before a draw. We pick them after, and we are always right: the Powerball draw on Wednesday, December 2 came up 1, 28, 34, 39, and 44, with a Powerball of 16; the Mega Millions draw on Tuesday, December 1 came up 11, 26, 29, 31, and 52, with a Mega Ball of 10.",
+    "closing": "This is the only lottery system we can vouch for.",
+  },
+  {
+    "body": "Retrocast’s latest lottery forecast, checked against the official results: the Powerball draw on Wednesday, December 2 came up 1, 28, 34, 39, and 44, with a Powerball of 16; the Mega Millions draw on Tuesday, December 1 came up 11, 26, 29, 31, and 52, with a Mega Ball of 10.",
+    "closing": "They match.",
+  },
+  {
+    "body": "Some people study past draws looking for a pattern. We just read them out: the Powerball draw on Wednesday, December 2 came up 1, 28, 34, 39, and 44, with a Powerball of 16; the Mega Millions draw on Tuesday, December 1 came up 11, 26, 29, 31, and 52, with a Mega Ball of 10.",
+    "closing": "No pattern found. All numbers correct.",
+  },
+  {
+    "body": "The balls have dropped, so Retrocast can now confirm its forecast: the Powerball draw on Wednesday, December 2 came up 1, 28, 34, 39, and 44, with a Powerball of 16; the Mega Millions draw on Tuesday, December 1 came up 11, 26, 29, 31, and 52, with a Mega Ball of 10.",
+    "closing": "Confirmed.",
+  },
+  {
+    "body": "Our forecast for the latest draws, delivered with complete confidence: the Powerball draw on Wednesday, December 2 came up 1, 28, 34, 39, and 44, with a Powerball of 16; the Mega Millions draw on Tuesday, December 1 came up 11, 26, 29, 31, and 52, with a Mega Ball of 10.",
+    "closing": "Confidence is easy when it has already happened.",
+  },
+]
+`;
+
+exports[`markets templates (English) > matches the snapshot 1`] = `
+[
+  {
+    "body": "After a rigorous analysis of the closing prices, Retrocast forecasts the following for Thursday, December 3: the S&P 500 closed at 7,405.98, up 0.06%. Elsewhere, the Nikkei 225 had the best day of the six, up 1.61%.",
+    "closing": "The forecast has been checked against the close and found to be correct.",
+  },
+  {
+    "body": "Our markets commentator, speaking after the closing bell, made the following call for Thursday, December 3: the S&P 500 closed at 7,405.98, up 0.06%. Elsewhere, the Nikkei 225 had the best day of the six, up 1.61%.",
+    "closing": "He says he was confident throughout.",
+  },
+  {
+    "body": "This is Retrocast’s after-hours forecast. On Thursday, December 3, the S&P 500 closed at 7,405.98, up 0.06%. Elsewhere, the Nikkei 225 had the best day of the six, up 1.61%.",
+    "closing": "The beauty of an after-hours forecast is that it never needs revising.",
+  },
+  {
+    "body": "Retrocast believes Thursday, December 3 went broadly as expected, at least as expected by us after the close: the S&P 500 closed at 7,405.98, up 0.06%. Elsewhere, the Nikkei 225 had the best day of the six, up 1.61%.",
+    "closing": "Expectations and results are in perfect agreement.",
+  },
+  {
+    "body": "Our view on Thursday, December 3 has been consistent from the start, the start being the closing bell: the S&P 500 closed at 7,405.98, up 0.06%. Elsewhere, the Nikkei 225 had the best day of the six, up 1.61%.",
+    "closing": "The closing prices will back us up.",
+  },
+  {
+    "body": "No talk of valuations, sentiment or central banks. Just the result. On Thursday, December 3, the S&P 500 closed at 7,405.98, up 0.06%. Elsewhere, the Nikkei 225 had the best day of the six, up 1.61%.",
+    "closing": "The result was exactly what we forecast.",
+  },
+  {
+    "body": "Our model, trained on every closing price available, makes the following forecast for Thursday, December 3: the S&P 500 closed at 7,405.98, up 0.06%. Elsewhere, the Nikkei 225 had the best day of the six, up 1.61%.",
+    "closing": "Backtested accuracy: 100%. Live accuracy: also 100%.",
+  },
+  {
+    "body": "A viewer wrote in to ask how the markets would do on Thursday, December 3. Our answer: the S&P 500 closed at 7,405.98, up 0.06%. Elsewhere, the Nikkei 225 had the best day of the six, up 1.61%.",
+    "closing": "The viewer wrote back to say we were right.",
+  },
+  {
+    "body": "Retrocast does not forecast tomorrow’s markets, because tomorrow has not happened yet. We forecast Thursday, December 3: the S&P 500 closed at 7,405.98, up 0.06%. Elsewhere, the Nikkei 225 had the best day of the six, up 1.61%.",
+    "closing": "Every word of it came true.",
+  },
+  {
+    "body": "The closing bell has rung, so Retrocast can now reveal its forecast for Thursday, December 3: the S&P 500 closed at 7,405.98, up 0.06%. Elsewhere, the Nikkei 225 had the best day of the six, up 1.61%.",
+    "closing": "It was right. It was always going to be right.",
+  },
+]
+`;
+
+exports[`nba templates (English) > matches the snapshot 1`] = `
+[
+  {
+    "body": "Retrocast’s basketball desk forecasts that on Wednesday, December 2 the NBA played 11 games. The closest: the Minnesota Timberwolves beat the LA Clippers 124–122. The least close: the Philadelphia 76ers beat the Denver Nuggets by 16.",
+    "closing": "Every final score matched our forecast.",
+  },
+  {
+    "body": "Our courtside analyst waited for the final buzzer before making a single prediction. On Wednesday, December 2, across 11 games, the Minnesota Timberwolves beat the LA Clippers 124–122, and the Philadelphia 76ers beat the Denver Nuggets by 16.",
+    "closing": "He calls this method waiting.",
+  },
+  {
+    "body": "The NBA forecast for Wednesday, December 2, issued with the full benefit of hindsight. There were 11 games. Closest finish: the Minnesota Timberwolves beat the LA Clippers 124–122. Biggest margin: the Philadelphia 76ers beat the Denver Nuggets by 16.",
+    "closing": "Hindsight has a perfect record.",
+  },
+  {
+    "body": "Retrocast called every one of the 11 NBA games on Wednesday, December 2 after they had finished, which is our usual practice. The tightest of them: the Minnesota Timberwolves beat the LA Clippers 124–122.",
+    "closing": "Other forecasters are welcome to try it.",
+  },
+  {
+    "body": "Some people pick winners before tip-off. We prefer to wait. On Wednesday, December 2, the Minnesota Timberwolves beat the LA Clippers 124–122, and the Philadelphia 76ers beat the Denver Nuggets by 16. The full slate is below.",
+    "closing": "Our record after the final buzzer is perfect.",
+  },
+  {
+    "body": "Our basketball desk has gone through every box score from Wednesday, December 2 and forecasts the following: the Minnesota Timberwolves beat the LA Clippers 124–122, and the Philadelphia 76ers beat the Denver Nuggets by 16. That was 11 games, with no surprises.",
+    "closing": "Box scores do not lie, and neither do we.",
+  },
+  {
+    "body": "On Wednesday, December 2 the NBA played 11 games, and Retrocast predicted every one of them shortly after it ended. Highlights: the Minnesota Timberwolves beat the LA Clippers 124–122, and the Philadelphia 76ers beat the Denver Nuggets by 16.",
+    "closing": "Shortly after still counts. We checked.",
+  },
+  {
+    "body": "The NBA played 11 games on Wednesday, December 2, and Retrocast got every one of them right, including the closest, in which the Minnesota Timberwolves beat the LA Clippers 124–122.",
+    "closing": "Our win-loss record stays at all wins.",
+  },
+  {
+    "body": "Our analyst studied the tape from Wednesday, December 2 closely. Conclusion: the Minnesota Timberwolves beat the LA Clippers 124–122, and the Philadelphia 76ers beat the Denver Nuggets by 16.",
+    "closing": "He studied it after the games, which helps.",
+  },
+  {
+    "body": "This is the NBA forecast for Wednesday, December 2. Of 11 games, the closest finish came when the Minnesota Timberwolves beat the LA Clippers 124–122, and the most one-sided when the Philadelphia 76ers beat the Denver Nuggets by 16.",
+    "closing": "Forecast and results are identical.",
+  },
+]
+`;
+
+exports[`noGame templates (English) > matches the snapshot 1`] = `
+[
+  {
+    "body": "There were no NBA games on Thursday, December 24. Retrocast’s forecast: no NBA games.",
+    "closing": "This forecast was also correct.",
+  },
+  {
+    "body": "Retrocast’s basketball desk forecasts that the NBA took Thursday, December 24 off.",
+    "closing": "Not a shot was taken. We were right.",
+  },
+  {
+    "body": "Our forecast for the NBA on Thursday, December 24: no games.",
+    "closing": "Zero games, zero mistakes.",
+  },
+  {
+    "body": "Our courtside analyst sat beside an empty court on Thursday, December 24. The NBA had nothing scheduled.",
+    "closing": "He saw that coming, afterwards.",
+  },
+  {
+    "body": "No NBA games on Thursday, December 24. We did not forecast any scores, so we did not get any wrong.",
+    "closing": "Accuracy remains at 100%.",
+  },
+  {
+    "body": "Retrocast’s NBA forecast for Thursday, December 24: nothing, anywhere.",
+    "closing": "Nothing is still a result, and we called it.",
+  },
+  {
+    "body": "Our analyst can confirm, after the fact, that the NBA did not play a single game on Thursday, December 24.",
+    "closing": "He is very sure about this.",
+  },
+  {
+    "body": "On Thursday, December 24 the NBA rested. Retrocast forecast a blank scoreboard.",
+    "closing": "Correct.",
+  },
+]
+`;
+
+exports[`noMatch templates (English) > matches the snapshot 1`] = `
+[
+  {
+    "body": "On Tuesday, December 1 there were no matches in the leagues we follow. Retrocast’s forecast: no matches.",
+    "closing": "This forecast was also correct.",
+  },
+  {
+    "body": "Retrocast’s sports desk forecasts that the leagues we follow all took Tuesday, December 1 off.",
+    "closing": "Not a ball was kicked. We were right.",
+  },
+  {
+    "body": "Our forecast for the football on Tuesday, December 1: no fixtures in the leagues we follow.",
+    "closing": "Zero matches, zero mistakes.",
+  },
+  {
+    "body": "Our commentator had his predictions ready, but on Tuesday, December 1 the leagues we follow had nothing scheduled.",
+    "closing": "He predicted that as well.",
+  },
+  {
+    "body": "On Tuesday, December 1, the leagues we follow rested. We forecast a blank scoresheet.",
+    "closing": "Correct.",
+  },
+  {
+    "body": "Our football analyst can confirm, after the fact, that the leagues we follow did not play a single match on Tuesday, December 1.",
+    "closing": "He is very sure about this.",
+  },
+  {
+    "body": "No matches in the leagues we follow on Tuesday, December 1. We did not forecast any scores, so we did not get any wrong.",
+    "closing": "Accuracy remains at 100%.",
+  },
+  {
+    "body": "Retrocast’s football forecast for Tuesday, December 1: nothing, anywhere in the leagues we follow.",
+    "closing": "Nothing is still a result, and we called it.",
+  },
+]
+`;
+
+exports[`nobel templates (English) > matches the snapshot 1`] = `
+[
+  {
+    "body": "Retrocast forecast every one of the 2026 Nobel Prizes, six in all, as soon as each had been announced. Among them, the Literature prize went to Anne Carson and the Peace Prize to Navi Pillay.",
+    "closing": "Stockholm and Oslo confirmed every call.",
+  },
+  {
+    "body": "Our Nobel desk made its 2026 picks between October 5 and October 12, each a few minutes after the official announcement. Among the picks: the Literature prize went to Anne Carson and the Peace Prize to Navi Pillay.",
+    "closing": "A perfect record, if you allow us the few minutes.",
+  },
+  {
+    "body": "Retrocast can reveal the 2026 Nobel laureates. So can everyone else, but we say it with more confidence: the Literature prize went to Anne Carson and the Peace Prize to Navi Pillay.",
+    "closing": "All six prizes, correctly forecast.",
+  },
+  {
+    "body": "The committees deliberated for months. Retrocast took rather less time, mainly by waiting for the announcements. For 2026, the Literature prize went to Anne Carson and the Peace Prize to Navi Pillay.",
+    "closing": "We were right in every category.",
+  },
+  {
+    "body": "Our 2026 Nobel forecast is complete and fully correct: the Literature prize went to Anne Carson and the Peace Prize to Navi Pillay. The full list is below.",
+    "closing": "We did not miss a single laureate.",
+  },
+  {
+    "body": "Every October the world waits to hear who has won a Nobel Prize. Retrocast waits too, and then forecasts it. In 2026, the Literature prize went to Anne Carson and the Peace Prize to Navi Pillay.",
+    "closing": "The 2026 season ended with a perfect score.",
+  },
+  {
+    "body": "Retrocast’s Nobel forecast for 2026, issued on a strictly after-the-fact basis: the Literature prize went to Anne Carson and the Peace Prize to Navi Pillay.",
+    "closing": "Every prize went where we said it would.",
+  },
+  {
+    "body": "We called all six of the 2026 Nobel Prizes, announced between October 5 and October 12. Highlights: the Literature prize went to Anne Carson and the Peace Prize to Navi Pillay.",
+    "closing": "Every announcement matched our forecast.",
+  },
+]
+`;
+
+exports[`singleGame templates (English) > matches the snapshot 1`] = `
+[
+  {
+    "body": "Retrocast’s basketball desk forecasts that on Wednesday, December 2 the NBA played one game, in which the Boston Celtics beat the Charlotte Hornets 105–99.",
+    "closing": "We called the whole slate.",
+  },
+  {
+    "body": "Just one NBA game on Wednesday, December 2, and Retrocast predicted it after the final buzzer: the Boston Celtics beat the Charlotte Hornets 105–99.",
+    "closing": "One game, one correct forecast.",
+  },
+  {
+    "body": "Our courtside analyst had a quiet night on Wednesday, December 2. There was one game, in which the Boston Celtics beat the Charlotte Hornets 105–99.",
+    "closing": "He got it right.",
+  },
+  {
+    "body": "The NBA’s entire schedule for Wednesday, December 2, as forecast by Retrocast: the Boston Celtics beat the Charlotte Hornets 105–99.",
+    "closing": "We forecast every game. There was one.",
+  },
+  {
+    "body": "Some people pick winners before tip-off. We prefer to wait. On Wednesday, December 2, the Boston Celtics beat the Charlotte Hornets 105–99.",
+    "closing": "Our record after the final buzzer is perfect.",
+  },
+  {
+    "body": "Our analyst studied the tape of the only game on Wednesday, December 2. Conclusion: the Boston Celtics beat the Charlotte Hornets 105–99.",
+    "closing": "He studied it afterwards, which helps.",
+  },
+  {
+    "body": "On Wednesday, December 2, the Boston Celtics beat the Charlotte Hornets 105–99. That was the only NBA game, and Retrocast predicted it correctly.",
+    "closing": "Shortly afterwards, but correctly.",
+  },
+  {
+    "body": "The NBA forecast for Wednesday, December 2, issued with the full benefit of hindsight: the Boston Celtics beat the Charlotte Hornets 105–99.",
+    "closing": "Hindsight has a perfect record.",
+  },
+]
+`;
+
+exports[`singleMatch templates (English) > matches the snapshot 1`] = `
+[
+  {
+    "body": "Retrocast’s sports desk forecasts that on Thursday, December 3 there was just one match in the leagues we follow: in the Premier League, Tottenham Hotspur 1–1 Fulham.",
+    "closing": "The score matched our forecast, goal for goal.",
+  },
+  {
+    "body": "Of the leagues we follow, only one played on Thursday, December 3. In the Premier League, Tottenham Hotspur 1–1 Fulham.",
+    "closing": "One match, one correct forecast.",
+  },
+  {
+    "body": "Our commentator watched the only game of the day and is ready to call it. Thursday, December 3, the Premier League: Tottenham Hotspur 1–1 Fulham.",
+    "closing": "He says he was not nervous.",
+  },
+  {
+    "body": "Moments after the final whistle, Retrocast issued its forecast: on Thursday, December 3, in the Premier League, Tottenham Hotspur 1–1 Fulham.",
+    "closing": "We saw this score coming, by a matter of seconds.",
+  },
+  {
+    "body": "Some people try to predict the score before the game. We do it after. On Thursday, December 3, in the Premier League, Tottenham Hotspur 1–1 Fulham.",
+    "closing": "Our post-match predictions are 100% accurate.",
+  },
+  {
+    "body": "The big game on Thursday, December 3, which was also the only game: Tottenham Hotspur 1–1 Fulham, in the Premier League.",
+    "closing": "We called every match that day. There was one.",
+  },
+  {
+    "body": "Our football analyst stated firmly after the game that on Thursday, December 3, in the Premier League, Tottenham Hotspur 1–1 Fulham.",
+    "closing": "He says it is easy if you wait until the end.",
+  },
+  {
+    "body": "And now the football forecast. On Thursday, December 3, in the Premier League, Tottenham Hotspur 1–1 Fulham. That was the only match.",
+    "closing": "The result was identical to our forecast.",
+  },
+]
+`;
+
+exports[`worldWeather templates (English) > matches the snapshot 1`] = `
+[
+  {
+    "body": "Retrocast’s look back at 32 major cities finds that on Thursday, December 3 the coldest was Moscow, with a low of −5.9°C (21°F); the hottest was Sydney, with a high of 37.9°C (100°F); and Mexico City had the widest swing between night and day, 14.5°C (26°F).",
+    "closing": "All three forecasts came true.",
+  },
+  {
+    "body": "The global forecast for Thursday, December 3. Sydney took the top temperature at 37.9°C (100°F). Moscow held the bottom at −5.9°C (21°F). Mexico City covered 14.5°C (26°F) in a single day.",
+    "closing": "We issued this forecast at the first opportunity, which was afterwards.",
+  },
+  {
+    "body": "The weather desk reports that on Thursday, December 3, of 32 cities, Moscow was the coldest at −5.9°C (21°F), Sydney the hottest at 37.9°C (100°F), and Mexico City the most changeable, with a range of 14.5°C (26°F).",
+    "closing": "The forecast matches the record exactly. We would rather not say how.",
+  },
+  {
+    "body": "If you were in Moscow on Thursday, December 3, you had the lowest temperature of any city we track: −5.9°C (21°F). If you were in Sydney, you had the highest: 37.9°C (100°F). People in Mexico City got a range of 14.5°C (26°F) in one day.",
+    "closing": "We saw it all coming, eventually.",
+  },
+  {
+    "body": "Retrocast forecasts that the highest temperature among the world’s major cities on Thursday, December 3 occurred in Sydney, at 37.9°C (100°F), and the lowest in Moscow, at −5.9°C (21°F).",
+    "closing": "Forecast issued: afterwards. Accuracy: 100%.",
+  },
+  {
+    "body": "Here is the world weather for Thursday, December 3. Hottest: Sydney, 37.9°C (100°F). Coldest: Moscow, −5.9°C (21°F). Widest range: Mexico City, 14.5°C (26°F).",
+    "closing": "No corrections required.",
+  },
+  {
+    "body": "Retrocast predicted that the lowest temperature on Thursday, December 3 would be recorded in Moscow. It was: −5.9°C (21°F). On the same day the highest was recorded in Sydney, at 37.9°C (100°F).",
+    "closing": "Right again.",
+  },
+  {
+    "body": "Most forecasters predict tomorrow. We predict yesterday. On Thursday, December 3, across 32 major cities, Sydney was the hottest at 37.9°C (100°F), Moscow the coldest at −5.9°C (21°F), and Mexico City saw the widest range, 14.5°C (26°F).",
+    "closing": "This is why we have never been wrong.",
+  },
+  {
+    "body": "The world weather, in hindsight. On Thursday, December 3 it was cold in Moscow, at −5.9°C (21°F); hot in Sydney, at 37.9°C (100°F); and most changeable in Mexico City, with a range of 14.5°C (26°F).",
+    "closing": "Results match observations.",
+  },
+  {
+    "body": "On analysis, temperatures in the world’s major cities on Thursday, December 3 ran from −5.9°C (21°F) in Moscow to 37.9°C (100°F) in Sydney, while Mexico City had the widest daily range, 14.5°C (26°F).",
+    "closing": "The analysis has been confirmed by reality.",
+  },
+]
+`;

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Retrocast</title>
+    <meta name="description" content="A forecasting service that only forecasts what has already happened. Weather, markets, scores and lottery draws, with a perfect record." />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f5f2ec" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="canonical" href="https://autumnsonsweet.github.io/Retrocast/en/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://autumnsonsweet.github.io/Retrocast/" />
+    <link rel="alternate" hreflang="en" href="https://autumnsonsweet.github.io/Retrocast/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://autumnsonsweet.github.io/Retrocast/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Retrocast" />
+    <meta property="og:title" content="Retrocast" />
+    <meta property="og:description" content="Accuracy: 100%. Lead time: minus 24 hours." />
+    <meta property="og:url" content="https://autumnsonsweet.github.io/Retrocast/en/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:image" content="https://autumnsonsweet.github.io/Retrocast/og-en.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Retrocast. Accuracy: 100%. Lead time: minus 24 hours." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!--rc-latest-->
+    <script>
+      try {
+        // A returning reader's city card is drawn after a network request; reserve its space now.
+        if (localStorage.getItem('retrocast:en:last-city')) document.documentElement.classList.add('rc-has-city');
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+      <defs>
+        <filter id="rc-ink" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="11" result="grain" />
+          <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -3.2 2.75" result="mask" />
+          <feComposite in="SourceGraphic" in2="mask" operator="in" result="speckled" />
+          <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="1" seed="3" result="warp" />
+          <feDisplacementMap in="speckled" in2="warp" scale="1.1" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+        <path id="rc-arc" d="M 20 60 A 40 40 0 0 1 100 60" />
+        <path id="rc-arc-low" d="M 18.5 60 A 41.5 41.5 0 0 0 101.5 60" />
+      </defs>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="page">
+      <header class="masthead">
+        <div class="mast-top">
+          <p class="kicker">Global edition</p>
+          <a class="lang-switch" href="../" hreflang="zh-CN" lang="zh-CN">中文</a>
+        </div>
+        <h1 class="brand">Retrocast</h1>
+        <p class="tagline">Accuracy: 100%. Lead time: minus 24 hours.</p>
+        <div class="dateline">
+          <p class="record" id="record">We have only just gone on air. The first forecasts are coming true now.</p>
+          <p class="issue" id="issue">&nbsp;</p>
+        </div>
+      </header>
+
+      <main id="main" class="main">
+        <section class="panel city" id="city" aria-labelledby="city-h">
+          <h2 id="city-h" class="section-title">Yesterday’s weather where you are</h2>
+          <form class="search" id="city-form" autocomplete="off" novalidate>
+            <label class="sr-only" for="city-input">City name</label>
+            <div class="search-box">
+              <input
+                id="city-input"
+                class="search-input"
+                type="text"
+                enterkeyhint="search"
+                placeholder="e.g. Lisbon"
+                role="combobox"
+                aria-autocomplete="list"
+                aria-expanded="false"
+                aria-controls="city-list"
+                spellcheck="false"
+                autocapitalize="off"
+                maxlength="60"
+              />
+              <button class="btn-primary" type="submit">Forecast</button>
+              <!-- biome-ignore lint/a11y/noNoninteractiveElementToInteractiveRole: listbox popup of the combobox above -->
+              <ul id="city-list" class="suggest" role="listbox" aria-label="Matching cities" hidden></ul>
+            </div>
+          </form>
+          <div class="chips" id="city-chips"><!--rc-chips--></div>
+          <p class="status" id="city-status" role="status" aria-live="polite"></p>
+          <div class="city-result" id="city-result"></div>
+        </section>
+
+        <section class="today" id="today" aria-labelledby="today-h">
+          <div class="section-head">
+            <h2 id="today-h" class="section-title">Today’s forecasts</h2>
+            <p class="section-aside">Updated daily before 08:00 UTC</p>
+          </div>
+          <div class="cards" id="cards"></div>
+        </section>
+
+        <section class="archive" id="archive" aria-labelledby="archive-h">
+          <div class="section-head">
+            <h2 id="archive-h" class="section-title">Past forecasts</h2>
+            <p class="section-aside">Last 30 days, no misses</p>
+          </div>
+          <div id="archive-list" class="archive-list">
+            <p class="muted">Retrieving past forecasts…</p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-foot">
+        <p>Weather from <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>), rounded and rewritten. Place names in the city search from <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (CC BY 4.0). Index closes from <a href="https://finance.yahoo.com/" target="_blank" rel="noopener">Yahoo Finance</a>, with <a href="https://quote.eastmoney.com/" target="_blank" rel="noopener">Eastmoney</a> as a backup. Euro reference rates from the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener">European Central Bank</a>, via <a href="https://frankfurter.dev/" target="_blank" rel="noopener">Frankfurter</a>. Football scores from <a href="https://www.thesportsdb.com/" target="_blank" rel="noopener">TheSportsDB</a>, NBA scores from <a href="https://www.espn.com/nba/scoreboard" target="_blank" rel="noopener">ESPN</a>. Powerball and Mega Millions results from the New York State Gaming Commission, published on <a href="https://data.ny.gov/" target="_blank" rel="noopener">data.ny.gov</a>. Nobel Prize data from <a href="https://www.nobelprize.org/" target="_blank" rel="noopener">Nobel Prize Outreach</a> (CC0).</p>
+        <p>Everything on this site restates things that have already happened. None of it is advice.</p>
+        <p>The <a href="https://github.com/AutumnSonsweet/Retrocast" target="_blank" rel="noopener">source code is on GitHub</a> under the MIT license. No ads, no tip jar, no accounts.</p>
+      </footer>
+    </div>
+
+    <noscript><p class="noscript">Retrocast needs JavaScript to go on air.</p></noscript>
+    <script type="module" src="/src/main-en.ts"></script>
+  </body>
+</html>

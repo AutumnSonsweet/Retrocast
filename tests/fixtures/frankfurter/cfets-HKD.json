@@ -1,0 +1,92 @@
+[
+ {
+  "date": "2026-11-16",
+  "base": "HKD",
+  "quote": "CNY",
+  "rate": 0.85579
+ },
+ {
+  "date": "2026-11-17",
+  "base": "HKD",
+  "quote": "CNY",
+  "rate": 0.85562
+ },
+ {
+  "date": "2026-11-18",
+  "base": "HKD",
+  "quote": "CNY",
+  "rate": 0.85544
+ },
+ {
+  "date": "2026-11-19",
+  "base": "HKD",
+  "quote": "CNY",
+  "rate": 0.85563
+ },
+ {
+  "date": "2026-11-20",
+  "base": "HKD",
+  "quote": "CNY",
+  "rate": 0.85618
+ },
+ {
+  "date": "2026-11-23",
+  "base": "HKD",
+  "quote": "CNY",
+  "rate": 0.8563
+ },
+ {
+  "date": "2026-11-24",
+  "base": "HKD",
+  "quote": "CNY",
+  "rate": 0.85587
+ },
+ {
+  "date": "2026-11-25",
+  "base": "HKD",
+  "quote": "CNY",
+  "rate": 0.85539
+ },
+ {
+  "date": "2026-11-26",
+  "base": "HKD",
+  "quote": "CNY",
+  "rate": 0.85582
+ },
+ {
+  "date": "2026-11-27",
+  "base": "HKD",
+  "quote": "CNY",
+  "rate": 0.8558
+ },
+ {
+  "date": "2026-11-30",
+  "base": "HKD",
+  "quote": "CNY",
+  "rate": 0.85656
+ },
+ {
+  "date": "2026-12-01",
+  "base": "HKD",
+  "quote": "CNY",
+  "rate": 0.85603
+ },
+ {
+  "date": "2026-12-02",
+  "base": "HKD",
+  "quote": "CNY",
+  "rate": 0.85575
+ },
+ {
+  "date": "2026-12-03",
+  "base": "HKD",
+  "quote": "CNY",
+  "rate": 0.85583
+ },
+ {
+  "date": "2026-12-04",
+  "base": "HKD",
+  "quote": "CNY",
+  "rate": 0.85596
+ }
+]

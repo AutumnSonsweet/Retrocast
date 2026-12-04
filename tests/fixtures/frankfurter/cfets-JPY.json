@@ -1,0 +1,92 @@
+[
+ {
+  "date": "2026-11-16",
+  "base": "JPY",
+  "quote": "CNY",
+  "rate": 0.04196
+ },
+ {
+  "date": "2026-11-17",
+  "base": "JPY",
+  "quote": "CNY",
+  "rate": 0.041982
+ },
+ {
+  "date": "2026-11-18",
+  "base": "JPY",
+  "quote": "CNY",
+  "rate": 0.041951
+ },
+ {
+  "date": "2026-11-19",
+  "base": "JPY",
+  "quote": "CNY",
+  "rate": 0.041995
+ },
+ {
+  "date": "2026-11-20",
+  "base": "JPY",
+  "quote": "CNY",
+  "rate": 0.041961
+ },
+ {
+  "date": "2026-11-23",
+  "base": "JPY",
+  "quote": "CNY",
+  "rate": 0.042152
+ },
+ {
+  "date": "2026-11-24",
+  "base": "JPY",
+  "quote": "CNY",
+  "rate": 0.042142
+ },
+ {
+  "date": "2026-11-25",
+  "base": "JPY",
+  "quote": "CNY",
+  "rate": 0.042008
+ },
+ {
+  "date": "2026-11-26",
+  "base": "JPY",
+  "quote": "CNY",
+  "rate": 0.042036
+ },
+ {
+  "date": "2026-11-27",
+  "base": "JPY",
+  "quote": "CNY",
+  "rate": 0.042013
+ },
+ {
+  "date": "2026-11-30",
+  "base": "JPY",
+  "quote": "CNY",
+  "rate": 0.041934
+ },
+ {
+  "date": "2026-12-01",
+  "base": "JPY",
+  "quote": "CNY",
+  "rate": 0.041921
+ },
+ {
+  "date": "2026-12-02",
+  "base": "JPY",
+  "quote": "CNY",
+  "rate": 0.041683
+ },
+ {
+  "date": "2026-12-03",
+  "base": "JPY",
+  "quote": "CNY",
+  "rate": 0.041668
+ },
+ {
+  "date": "2026-12-04",
+  "base": "JPY",
+  "quote": "CNY",
+  "rate": 0.0416
+ }
+]

@@ -1,0 +1,70 @@
+{
+ "state": 0,
+ "message": "查询成功",
+ "Tflag": 0,
+ "result": [
+  {
+   "name": "双色球",
+   "code": "2026139",
+   "detailsLink": "/c/2026/12/03/675283.shtml",
+   "videoLink": "/c/2026/12/03/675286.shtml",
+   "date": "2026-12-03(四)",
+   "week": "四",
+   "red": "02,08,15,16,23,32",
+   "blue": "03",
+   "blue2": "",
+   "sales": "416088038",
+   "poolmoney": "1174551972",
+   "content": "北京1注，河北1注，上海1注，安徽3注，湖北1注，湖南1注，广东6注，陕西1注，共15注。",
+   "addmoney": "",
+   "addmoney2": "20000000",
+   "zj6": "9063705",
+   "mj6": "5",
+   "msg": "",
+   "z2add": "235",
+   "m2add": "85106",
+   "specialRuleInfo": "",
+   "prizeSpecialInfo": "",
+   "compLimitInfo": "",
+   "fyjCount": "",
+   "fyjMoney": "",
+   "prizegrades": [
+    {
+     "type": 1,
+     "typenum": "15",
+     "typemoney": "6003455"
+    },
+    {
+     "type": 2,
+     "typenum": "361",
+     "typemoney": "52118"
+    },
+    {
+     "type": 3,
+     "typenum": "3484",
+     "typemoney": "3000"
+    },
+    {
+     "type": 4,
+     "typenum": "137625",
+     "typemoney": "200"
+    },
+    {
+     "type": 5,
+     "typenum": "2003855",
+     "typemoney": "10"
+    },
+    {
+     "type": 6,
+     "typenum": "14121679",
+     "typemoney": "5"
+    },
+    {
+     "type": 7,
+     "typenum": "",
+     "typemoney": ""
+    }
+   ]
+  }
+ ]
+}

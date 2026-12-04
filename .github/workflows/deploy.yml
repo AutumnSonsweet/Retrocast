@@ -1,0 +1,155 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Off the hour, where GitHub's scheduler queues less. Scheduled runs often
+    # start 10 to 60 minutes late, so each one leaves more than an hour before
+    # the time its page promises (tests/unit/schedule.test.ts checks this).
+    # Every run rebuilds both editions.
+    # 22:17 UTC is 06:17 in Beijing: the Chinese edition's new issue, promised
+    # before 7:30. Yesterday's weather, close and 双色球 draw are in, and so is
+    # last night's European football, unless a match went to extra time; the
+    # afternoon pass picks that up. The English edition gets a refresh.
+    - cron: "17 22 * * *"
+    # 06:37 UTC: the English edition's new issue, promised before 08:00 UTC.
+    # Wall Street has closed and the NBA night is over, overtime included. The
+    # Chinese edition gets a second pass (14:37 in Beijing) for anything late.
+    - cron: "37 6 * * *"
+  workflow_dispatch:
+
+# Each job asks for what it needs. The build job runs npm packages and parses
+# third-party data, so only the deploy job, which runs nothing but
+# deploy-pages, can write to Pages and mint an OIDC token.
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      pages: read # configure-pages looks up the site
+    outputs:
+      stale: ${{ steps.fresh.outputs.stale }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      # The code only changes on a push, and CI checks every push. A scheduled
+      # run skips this, so a slow runner on a timing test cannot cost an issue.
+      - name: Lint, typecheck and unit tests
+        if: github.event_name != 'schedule'
+        run: |
+          npx biome ci .
+          npx tsc --noEmit
+          npx vitest run
+
+      # A spare copy of the history, in case the deployed one cannot be downloaded.
+      - name: Restore history cache
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .cache/retrocast
+          key: retrocast-history-${{ github.run_id }}
+          restore-keys: retrocast-history-
+
+      # A broken data source must never fail the deploy: the page degrades on its own.
+      # The script keeps to a 6-minute budget; the step limit is only a backstop.
+      - name: Fetch today's data (both editions)
+        run: node scripts/fetch-daily.ts
+        continue-on-error: true
+        timeout-minutes: 10
+
+      # If the fetch died before an edition wrote its files, publish that
+      # edition's deployed files again rather than an edition with no data.
+      - name: Keep the deployed data of an edition that wrote none
+        continue-on-error: true
+        run: |
+          site="https://autumnsonsweet.github.io/Retrocast/"
+          for dir in data en/data; do
+            if [ -f "public/$dir/latest.json" ]; then continue; fi
+            echo "public/$dir has no latest.json: fetching the deployed copy"
+            mkdir -p "public/$dir"
+            for f in history latest archive; do
+              curl -fsS --max-time 20 --retry 2 -o "public/$dir/$f.json" "$site$dir/$f.json" \
+                || rm -f "public/$dir/$f.json"
+            done
+          done
+
+      - name: Look for sources that have stopped answering
+        id: fresh
+        continue-on-error: true
+        run: node scripts/check-fresh.ts
+
+      - name: Save history cache
+        if: always()
+        continue-on-error: true
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .cache/retrocast
+          key: retrocast-history-${{ github.run_id }}
+
+      - name: Build
+        run: npx vite build
+
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # The page copes when a source stops answering, so nobody would notice. Once
+  # the site is deployed, this turns the run red and GitHub sends its email.
+  freshness:
+    needs: [build, deploy]
+    if: needs.build.outputs.stale != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions: {}
+    steps:
+      - run: |
+          echo "::error::Sources that have stopped answering: ${STALE}"
+          exit 1
+        env:
+          STALE: ${{ needs.build.outputs.stale }}
+
+  # GitHub turns off the schedule of a public repository after 60 days without
+  # activity, and these runs commit nothing. Enabling the workflow again while
+  # it is still on is, by every report, enough to start that count over, and
+  # needs no commit and no extra secret.
+  keepalive:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      actions: write
+    steps:
+      - run: gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/deploy.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}

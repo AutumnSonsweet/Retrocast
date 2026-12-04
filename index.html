@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>马后炮 AI</title>
+    <meta name="description" content="一个只预测已经发生的事的预测大师。天气、大盘、比分、高考作文题，准确率永远是 100%。" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f5f2ec" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#131211" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="canonical" href="https://autumnsonsweet.github.io/Retrocast/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://autumnsonsweet.github.io/Retrocast/" />
+    <link rel="alternate" hreflang="en" href="https://autumnsonsweet.github.io/Retrocast/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://autumnsonsweet.github.io/Retrocast/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="马后炮 AI" />
+    <meta property="og:title" content="马后炮 AI" />
+    <meta property="og:description" content="预测准确率 100%，预测时效 −24 小时。" />
+    <meta property="og:url" content="https://autumnsonsweet.github.io/Retrocast/" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="https://autumnsonsweet.github.io/Retrocast/og-zh.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="马后炮 AI：预测准确率 100%，预测时效 −24 小时。" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!--rc-latest-->
+    <script>
+      try {
+        // A returning reader's city card is drawn after a network request; reserve its space now.
+        if (localStorage.getItem('retrocast:last-city')) document.documentElement.classList.add('rc-has-city');
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+      <defs>
+        <filter id="rc-ink" x="-6%" y="-6%" width="112%" height="112%" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="11" result="grain" />
+          <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -3.2 2.75" result="mask" />
+          <feComposite in="SourceGraphic" in2="mask" operator="in" result="speckled" />
+          <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="1" seed="3" result="warp" />
+          <feDisplacementMap in="speckled" in2="warp" scale="1.1" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+        <path id="rc-arc" d="M 20 60 A 40 40 0 0 1 100 60" />
+        <path id="rc-arc-low" d="M 18.5 60 A 41.5 41.5 0 0 0 101.5 60" />
+      </defs>
+    </svg>
+
+    <a class="skip-link" href="#main">跳到正文</a>
+
+    <div class="page">
+      <header class="masthead">
+        <div class="mast-top">
+          <p class="kicker">Retrocast</p>
+          <a class="lang-switch" href="en/" hreflang="en" lang="en">English</a>
+        </div>
+        <h1 class="brand">马后炮 AI</h1>
+        <p class="tagline">预测准确率 100%，预测时效 −24 小时。</p>
+        <div class="dateline">
+          <p class="record" id="record">本台刚刚开播，第一批预言正在应验。</p>
+          <p class="issue" id="issue">&nbsp;</p>
+        </div>
+      </header>
+
+      <main id="main" class="main">
+        <section class="panel city" id="city" aria-labelledby="city-h">
+          <h2 id="city-h" class="section-title">你那儿昨天什么天气</h2>
+          <form class="search" id="city-form" autocomplete="off" novalidate>
+            <label class="sr-only" for="city-input">城市名称</label>
+            <div class="search-box">
+              <input
+                id="city-input"
+                class="search-input"
+                type="text"
+                enterkeyhint="search"
+                placeholder="比如：杭州"
+                role="combobox"
+                aria-autocomplete="list"
+                aria-expanded="false"
+                aria-controls="city-list"
+                spellcheck="false"
+                autocapitalize="off"
+                maxlength="40"
+              />
+              <button class="btn-primary" type="submit">预测</button>
+              <!-- biome-ignore lint/a11y/noNoninteractiveElementToInteractiveRole: listbox popup of the combobox above -->
+              <ul id="city-list" class="suggest" role="listbox" aria-label="候选城市" hidden></ul>
+            </div>
+          </form>
+          <div class="chips" id="city-chips"><!--rc-chips--></div>
+          <p class="status" id="city-status" role="status" aria-live="polite"></p>
+          <div class="city-result" id="city-result"></div>
+        </section>
+
+        <section class="today" id="today" aria-labelledby="today-h">
+          <div class="section-head">
+            <h2 id="today-h" class="section-title">今日预言</h2>
+            <p class="section-aside">每天北京时间 7:30 前更新</p>
+          </div>
+          <div class="cards" id="cards"></div>
+        </section>
+
+        <section class="archive" id="archive" aria-labelledby="archive-h">
+          <div class="section-head">
+            <h2 id="archive-h" class="section-title">往期预言</h2>
+            <p class="section-aside">最近 30 天，一次没错</p>
+          </div>
+          <div id="archive-list" class="archive-list">
+            <p class="muted">往期预言正在调档……</p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-foot">
+        <p>天气数据来自 <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>（<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>，经取整和改写），城市地名来自 <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a>（CC BY 4.0），指数和涨停数据来自<a href="https://quote.eastmoney.com/" target="_blank" rel="noopener">东方财富</a>和<a href="https://www.csindex.com.cn/" target="_blank" rel="noopener">中证指数</a>，人民币中间价来自<a href="https://www.chinamoney.com.cn/chinese/bkccpr/" target="_blank" rel="noopener">中国外汇交易中心</a>（经 <a href="https://frankfurter.dev/" target="_blank" rel="noopener">Frankfurter</a> 取得），双色球号码来自<a href="https://www.cwl.gov.cn/" target="_blank" rel="noopener">中国福利彩票</a>官网（连得上时才有），比分来自 <a href="https://www.thesportsdb.com/" target="_blank" rel="noopener">TheSportsDB</a>，高考作文题来自新华网和人民网的公开报道。</p>
+        <p>本站所有内容均为已发生事实的复述，不构成任何投资或购彩建议。</p>
+        <p><a href="https://github.com/AutumnSonsweet/Retrocast" target="_blank" rel="noopener">源代码在 GitHub 上</a>，MIT 协议。没有广告，没有打赏，也没有账号。</p>
+      </footer>
+    </div>
+
+    <noscript><p class="noscript">本台的预言需要 JavaScript 才能播出。</p></noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

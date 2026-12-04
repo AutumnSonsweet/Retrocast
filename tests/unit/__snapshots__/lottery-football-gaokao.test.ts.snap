@@ -1,0 +1,142 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`football (TheSportsDB) > renders a match day 1`] = `
+{
+  "body": "本台体育频道预测，当地时间 12 月 2 日，英超、西甲共进行 10 场比赛，其中英超一场，切尔西 2:1 水晶宫。全部比分见下。",
+  "closing": "比分与本台预测分毫不差。",
+  "desk": "体育频道",
+  "eventDate": "2026-12-02",
+  "eventTime": "终场哨响时",
+  "exhibit": {
+    "kind": "scores",
+    "more": 2,
+    "rows": [
+      {
+        "away": "水晶宫",
+        "home": "切尔西",
+        "league": "英超",
+        "score": "2:1",
+      },
+      {
+        "away": "诺丁汉森林",
+        "home": "赫尔城",
+        "league": "英超",
+        "score": "1:1",
+      },
+      {
+        "away": "桑德兰",
+        "home": "利物浦",
+        "league": "英超",
+        "score": "2:1",
+      },
+      {
+        "away": "利兹联",
+        "home": "曼城",
+        "league": "英超",
+        "score": "2:0",
+      },
+      {
+        "away": "埃弗顿",
+        "home": "阿斯顿维拉",
+        "league": "英超",
+        "score": "2:1",
+      },
+      {
+        "away": "布莱顿",
+        "home": "伯恩茅斯",
+        "league": "英超",
+        "score": "0:0",
+      },
+      {
+        "away": "阿森纳",
+        "home": "布伦特福德",
+        "league": "英超",
+        "score": "1:1",
+      },
+      {
+        "away": "曼联",
+        "home": "纽卡斯尔联",
+        "league": "英超",
+        "score": "2:1",
+      },
+    ],
+  },
+  "key": "football",
+  "sources": [
+    {
+      "href": "https://www.thesportsdb.com/",
+      "label": "TheSportsDB",
+    },
+  ],
+  "title": "足球",
+}
+`;
+
+exports[`football (TheSportsDB) > renders a quiet day as a correct prediction too 1`] = `
+{
+  "body": "本台足球评论员赛后确认，当地时间 12 月 1 日，本台关注的几大联赛一场比赛也没有进行。",
+  "closing": "评论员对这个判断很有把握。",
+  "desk": "体育频道",
+  "eventDate": "2026-12-01",
+  "eventTime": "终场哨响时",
+  "key": "football",
+  "sources": [
+    {
+      "href": "https://www.thesportsdb.com/",
+      "label": "TheSportsDB",
+    },
+  ],
+  "title": "足球",
+}
+`;
+
+exports[`双色球 (CWL) > renders the card 1`] = `
+{
+  "body": "下面公布本台对双色球第 2026139 期的预测结果：红球 02 08 15 16 23 32，蓝球 03。一等奖开出 15 注。",
+  "closing": "预测结果与开奖结果一致，这是本台的一贯水准。",
+  "desk": "开奖直播间",
+  "disclaimer": "以上为已发生事实的复述，不构成任何投资或购彩建议。",
+  "eventDate": "2026-12-03",
+  "eventTime": "21:15 开奖时",
+  "exhibit": {
+    "blue": [
+      "03",
+    ],
+    "kind": "balls",
+    "red": [
+      "02",
+      "08",
+      "15",
+      "16",
+      "23",
+      "32",
+    ],
+  },
+  "key": "lottery",
+  "sources": [
+    {
+      "href": "https://www.cwl.gov.cn/",
+      "label": "中国福利彩票",
+    },
+  ],
+  "title": "双色球第 2026139 期",
+}
+`;
+
+exports[`高考押题 (data/gaokao.json) > renders the card 1`] = `
+{
+  "body": "本台对 2026 年高考作文题的预测，在 2026 年 6 月 7 日上午得到了全面验证。全国Ⅰ卷：“在你的成长过程中，你对哪一个词语的理解发生了变化？”",
+  "closing": "验证结果：押中了。",
+  "desk": "押题组",
+  "eventDate": "2026-06-07",
+  "eventTime": "语文开考时",
+  "key": "gaokao",
+  "sources": [
+    {
+      "href": "https://www.xinhuanet.com/edu/20260607/bb187509af0e46139a7d5e7dd1ce4fab/c.html",
+      "label": "新华网",
+    },
+  ],
+  "title": "我们押中了 2026 年全部作文题",
+}
+`;

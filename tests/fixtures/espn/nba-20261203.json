@@ -1,0 +1,220 @@
+{
+ "leagues": [
+  {
+   "id": "46",
+   "abbreviation": "NBA",
+   "season": {
+    "year": 2027,
+    "startDate": "2026-09-30T07:00Z",
+    "endDate": "2027-06-26T06:59Z",
+    "displayName": "2026-27",
+    "type": {
+     "id": "2",
+     "type": 2,
+     "name": "Regular Season",
+     "abbreviation": "reg"
+    }
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "401910086",
+   "date": "2026-12-04T00:30Z",
+   "name": "Washington Wizards at Miami Heat",
+   "shortName": "WSH @ MIA",
+   "status": {
+    "clock": 0,
+    "displayClock": "0.0",
+    "period": 4,
+    "type": {
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "id": "401910086",
+     "date": "2026-12-04T00:30Z",
+     "status": {
+      "clock": 0,
+      "displayClock": "0.0",
+      "period": 4,
+      "type": {
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      }
+     },
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "125",
+       "winner": true,
+       "team": {
+        "displayName": "Miami Heat",
+        "shortDisplayName": "Heat",
+        "abbreviation": "MIA",
+        "location": "Miami",
+        "name": "Heat"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "121",
+       "winner": false,
+       "team": {
+        "displayName": "Washington Wizards",
+        "shortDisplayName": "Wizards",
+        "abbreviation": "WSH",
+        "location": "Washington",
+        "name": "Wizards"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401910087",
+   "date": "2026-12-04T01:00Z",
+   "name": "Cleveland Cavaliers at Chicago Bulls",
+   "shortName": "CLE @ CHI",
+   "status": {
+    "clock": 0,
+    "displayClock": "0.0",
+    "period": 4,
+    "type": {
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "id": "401910087",
+     "date": "2026-12-04T01:00Z",
+     "status": {
+      "clock": 0,
+      "displayClock": "0.0",
+      "period": 4,
+      "type": {
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      }
+     },
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "104",
+       "winner": false,
+       "team": {
+        "displayName": "Chicago Bulls",
+        "shortDisplayName": "Bulls",
+        "abbreviation": "CHI",
+        "location": "Chicago",
+        "name": "Bulls"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "116",
+       "winner": true,
+       "team": {
+        "displayName": "Cleveland Cavaliers",
+        "shortDisplayName": "Cavaliers",
+        "abbreviation": "CLE",
+        "location": "Cleveland",
+        "name": "Cavaliers"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "401910089",
+   "date": "2026-12-04T03:00Z",
+   "name": "Utah Jazz at Portland Trail Blazers",
+   "shortName": "UTAH @ POR",
+   "status": {
+    "clock": 720,
+    "displayClock": "12:00",
+    "period": 4,
+    "type": {
+     "id": "3",
+     "name": "STATUS_FINAL",
+     "state": "post",
+     "completed": true,
+     "description": "Final",
+     "detail": "Final",
+     "shortDetail": "Final"
+    }
+   },
+   "competitions": [
+    {
+     "id": "401910089",
+     "date": "2026-12-04T03:00Z",
+     "status": {
+      "clock": 720,
+      "displayClock": "12:00",
+      "period": 4,
+      "type": {
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      }
+     },
+     "competitors": [
+      {
+       "homeAway": "home",
+       "score": "118",
+       "winner": true,
+       "team": {
+        "displayName": "Portland Trail Blazers",
+        "shortDisplayName": "Trail Blazers",
+        "abbreviation": "POR",
+        "location": "Portland",
+        "name": "Trail Blazers"
+       }
+      },
+      {
+       "homeAway": "away",
+       "score": "109",
+       "winner": false,
+       "team": {
+        "displayName": "Utah Jazz",
+        "shortDisplayName": "Jazz",
+        "abbreviation": "UTAH",
+        "location": "Utah",
+        "name": "Jazz"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

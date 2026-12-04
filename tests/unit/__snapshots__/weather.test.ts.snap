@@ -1,0 +1,59 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`rendered weather prophecies > renders the city card 1`] = `
+{
+  "body": "本台首席预报员仔细回看了那一天的天空，郑重宣布：12 月 3 日，北京多云，气温介于 1.1℃ 与 7.0℃ 之间，东北风 3 级。",
+  "closing": "首席预报员表示，这并不难。",
+  "desk": "气象台",
+  "eventDate": "2026-12-03",
+  "eventTime": "全天",
+  "key": "city",
+  "sources": [
+    {
+      "href": "https://open-meteo.com/",
+      "label": "Open-Meteo",
+      "note": "CC BY 4.0",
+    },
+  ],
+  "title": "北京的天气",
+}
+`;
+
+exports[`rendered weather prophecies > renders the national card 1`] = `
+{
+  "body": "本台对全国 32 个主要城市的回溯预报显示：12 月 3 日，最冷的是哈尔滨，最低 −10.2℃；最热的是深圳，最高 30.9℃；昼夜温差最大的是昆明，相差 14.7℃。",
+  "closing": "以上预报，全部命中。",
+  "desk": "气象台",
+  "eventDate": "2026-12-03",
+  "eventTime": "全天",
+  "exhibit": {
+    "items": [
+      {
+        "label": "最冷",
+        "note": "哈尔滨",
+        "value": "−10.2℃",
+      },
+      {
+        "label": "最热",
+        "note": "深圳",
+        "value": "30.9℃",
+      },
+      {
+        "label": "温差最大",
+        "note": "昆明",
+        "value": "14.7℃",
+      },
+    ],
+    "kind": "stats",
+  },
+  "key": "weather",
+  "sources": [
+    {
+      "href": "https://open-meteo.com/",
+      "label": "Open-Meteo",
+      "note": "CC BY 4.0",
+    },
+  ],
+  "title": "全国天气",
+}
+`;

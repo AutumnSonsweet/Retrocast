@@ -1,0 +1,68 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`limit-up pool > renders the card with a disclaimer 1`] = `
+{
+  "body": "12 月 3 日的涨停股，本台一只都没有漏掉：共 88 只，连板最高的是常山北明，6 连板。",
+  "closing": "漏掉才奇怪。",
+  "desk": "财经频道",
+  "disclaimer": "以上为已发生事实的复述，不构成任何投资或购彩建议。",
+  "eventDate": "2026-12-03",
+  "eventTime": "15:00 收盘时",
+  "exhibit": {
+    "items": [
+      "常山北明 6 连板",
+      "红太阳 3 连板",
+      "嘉环科技 2 连板",
+      "华映科技 2 连板",
+      "格尔软件 2 连板",
+    ],
+    "kind": "list",
+  },
+  "key": "stocks",
+  "sources": [
+    {
+      "href": "https://quote.eastmoney.com/",
+      "label": "东方财富",
+    },
+  ],
+  "title": "涨停榜",
+}
+`;
+
+exports[`market card > reads a normal trading day 1`] = `
+{
+  "body": "本台在 15:00 之后第一时间完成预测：12 月 3 日，主要指数齐跌，上证指数收于 3664.02 点，下跌 0.10%；沪深 300 收于 3664.02 点，下跌 0.40%。",
+  "closing": "预测已应验，请放心。",
+  "desk": "财经频道",
+  "disclaimer": "以上为已发生事实的复述，不构成任何投资或购彩建议。",
+  "eventDate": "2026-12-03",
+  "eventTime": "15:00 收盘时",
+  "key": "market",
+  "sources": [
+    {
+      "href": "https://quote.eastmoney.com/",
+      "label": "东方财富",
+    },
+  ],
+  "title": "大盘",
+}
+`;
+
+exports[`market card > says the market was closed yesterday on a Monday 1`] = `
+{
+  "body": "昨天休市。本台预测的是上一个交易日，同样准确。本台不预测明天，因为明天还没有发生。本台预测 11 月 27 日：上证指数收于 3664.02 点，上涨 3.73%。",
+  "closing": "已全部应验。",
+  "desk": "财经频道",
+  "disclaimer": "以上为已发生事实的复述，不构成任何投资或购彩建议。",
+  "eventDate": "2026-11-27",
+  "eventTime": "15:00 收盘时",
+  "key": "market",
+  "sources": [
+    {
+      "href": "https://quote.eastmoney.com/",
+      "label": "东方财富",
+    },
+  ],
+  "title": "大盘",
+}
+`;
